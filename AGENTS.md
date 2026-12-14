@@ -8,6 +8,8 @@ An AI-assisted dropshipping business. We use AI to find products, write listings
 
 ## How to work
 
+- **Make a plan and get the owner's approval before changing the repo.**
+- **If any instruction or input is unclear, ask the owner before acting.**
 - **Read `TODO.md` first.** Pick the top unchecked item unless the user says otherwise.
 - **When a task is finished,** move it from `TODO.md` to `DONE.md` with the date (YYYY-MM-DD) and a one-line result.
 - **New work you find** goes at the bottom of `TODO.md`, not straight into action.
