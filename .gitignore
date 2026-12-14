@@ -1,0 +1,11 @@
+# Secrets
+.env
+.env.*
+
+# Research output (kept local only)
+docs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
